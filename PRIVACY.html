@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — SelfNode AI</title>
+<meta name="description" content="SelfNode AI's privacy policy. Local-first on-device AI assistant. No analytics, no servers, no data collection.">
+<style>
+  :root {
+    --fg: #18181b;
+    --fg-muted: #52525b;
+    --bg: #fafaf9;
+    --surface: #ffffff;
+    --border: #e4e4e7;
+    --accent: #4F46E5;
+    --accent-bg: #EEF2FF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #fafafa;
+      --fg-muted: #a1a1aa;
+      --bg: #09090b;
+      --surface: #18181b;
+      --border: #27272a;
+      --accent: #A5B4FC;
+      --accent-bg: #1e1b4b;
+    }
+  }
+  html { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    color: var(--fg);
+    background: var(--bg);
+    line-height: 1.6;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 96px;
+    font-size: 16px;
+  }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 36px 0 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  h3 { font-size: 16px; margin: 20px 0 6px; color: var(--fg); }
+  p, ul, table { margin: 8px 0 14px; }
+  ul { padding-left: 20px; }
+  li { margin: 4px 0; }
+  .meta { color: var(--fg-muted); font-size: 14px; margin-bottom: 24px; }
+  .tldr {
+    background: var(--accent-bg);
+    border-left: 3px solid var(--accent);
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin: 18px 0 28px;
+  }
+  .tldr strong { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-weight: 600; }
+  code {
+    font-family: "SF Mono", Consolas, monospace;
+    background: var(--accent-bg);
+    color: var(--accent);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--fg-muted); font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — SelfNode AI</h1>
+<p class="meta">
+  <strong>Effective date:</strong> [REPLACE WITH RELEASE DATE — e.g. 1 December 2025]<br>
+  <strong>App:</strong> SelfNode AI (Android, package <code>com.nk.selfnodeai</code>)<br>
+  <strong>Contact:</strong> [REPLACE WITH YOUR EMAIL]
+</p>
+
+<div class="tldr">
+  <p><strong>TL;DR.</strong> SelfNode AI runs entirely on your phone by default.
+    We — the developer — do not operate any servers. We do not collect, store,
+    sell, share, or transfer any of your personal data. There is no analytics,
+    no telemetry, no crash reporting, no advertising and no account system.</p>
+  <p>A few features can connect to the internet <em>only when you turn them
+    on</em>, and in those cases the data goes from your phone directly to the
+    service you chose (e.g. OpenAI with your own API key, or a local LLM server
+    on your home Wi-Fi). We never see that data.</p>
+</div>
+
+<h2>1. Who is responsible for this policy</h2>
+<p>This app is published by <strong>[REPLACE WITH YOUR NAME OR LEGAL ENTITY]</strong>.
+  For any privacy question, you can reach the developer at
+  <strong>[REPLACE WITH EMAIL]</strong>.</p>
+<p>For the purposes of the EU GDPR, the developer is the data controller — but
+  there is no personal data flowing to the developer, so there is nothing to
+  control on the developer's side.</p>
+
+<h2>2. What data the app stores on your device</h2>
+<p>Everything you create or upload while using SelfNode AI is stored in the
+  app's private storage on your device:</p>
+<ul>
+  <li><strong>Profile</strong> — the name you enter during onboarding.</li>
+  <li><strong>Chat sessions</strong> — every message you and the assistant exchange.</li>
+  <li><strong>Knowledge Assistants and their documents</strong> — PDFs, Word
+    documents, EPUBs, text files and images you upload, and the extracted text
+    used for retrieval.</li>
+  <li><strong>Journal entries</strong> — mood scores, text you write, and any AI
+    reflection.</li>
+  <li><strong>Memory facts</strong> — short pieces of context you've asked the
+    assistant to remember (or that it has extracted from chats, if you enable
+    auto-learning).</li>
+  <li><strong>Generated pages</strong> — small HTML apps and forms you build
+    with the Page Builder.</li>
+  <li><strong>Settings</strong> — toggles, sliders, prompt overrides, model
+    selections.</li>
+  <li><strong>Downloaded model files</strong> — large <code>.bin</code> files
+    for the on-device language model. These contain no personal data.</li>
+  <li><strong>API keys and endpoint URLs</strong> (only if you provide them) —
+    stored encrypted using Android's hardware-backed keystore via
+    <code>EncryptedSharedPreferences</code>.</li>
+</ul>
+<p>None of this data is transmitted off your device by the app's own code. If
+  you uninstall the app, this data is removed by Android along with the app.
+  You can also tap <strong>Settings → Forget everything</strong> to wipe it in
+  one action.</p>
+
+<h2>3. Permissions the app requests, and why</h2>
+<p>The app requests these permissions. Each is used <em>only</em> for the
+  purpose listed below, on your device, and is never transmitted off-device by
+  us.</p>
+<table>
+  <thead>
+    <tr><th>Permission</th><th>Why it's used</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Internet</td>
+      <td>To download the on-device language model from HuggingFace, and — only
+        if you turn the relevant feature on — to reach a web search engine, a
+        cloud AI provider, or a local LLM server you've configured.</td>
+    </tr>
+    <tr>
+      <td>Notifications</td>
+      <td>To show a foreground-service notification while the assistant is
+        running in the background, as required by Android 13+.</td>
+    </tr>
+    <tr>
+      <td>Microphone (<code>RECORD_AUDIO</code>)</td>
+      <td>For dictation in the chat input. Recording uses Android's built-in
+        speech recognizer; the app does not capture or store raw audio.</td>
+    </tr>
+    <tr>
+      <td>Calendar (<code>READ_CALENDAR</code>, <code>WRITE_CALENDAR</code>)</td>
+      <td>The Daily Briefing feature reads upcoming events to build your
+        morning summary. The summary stays on your device unless you've
+        separately enabled a cloud provider for chat.</td>
+    </tr>
+    <tr>
+      <td>SMS (<code>READ_SMS</code>, <code>RECEIVE_SMS</code>)</td>
+      <td>The Daily Briefing can optionally surface recent SMS notifications.
+        Same on-device rule applies.</td>
+    </tr>
+    <tr>
+      <td>Foreground service (<code>FOREGROUND_SERVICE*</code>)</td>
+      <td>Required to keep the AI model loaded in memory and safely run
+        long-running tasks like document ingestion.</td>
+    </tr>
+    <tr>
+      <td>Wake lock</td>
+      <td>Prevents the device from sleeping during long generations.</td>
+    </tr>
+  </tbody>
+</table>
+<p>The app does <strong>not</strong> request: location, contacts, phone state,
+  advertising ID, camera, accounts, or any "manage all files" storage
+  permission.</p>
+
+<h2>4. What the app sends over the internet</h2>
+<p>The app makes only the following network requests, and only in the
+  situations described:</p>
+
+<h3>4.1 Model download (required, one-time)</h3>
+<p>When you first launch the app you'll be asked to download a language model
+  file. The download is an anonymous HTTPS request to
+  <code>huggingface.co/litert-community/...</code>. The request contains no
+  user-identifying information beyond what every HTTPS request carries (IP
+  address visible to HuggingFace, standard User-Agent string).</p>
+
+<h3>4.2 Web search (off by default)</h3>
+<p>If you turn on <em>Settings → Web search</em>, the assistant can send your
+  typed question (or a rewritten version of it) to <strong>DuckDuckGo</strong>
+  (<code>html.duckduckgo.com</code>) to retrieve search snippets used as
+  context for the answer. DuckDuckGo's own privacy policy applies to that
+  request. We do not proxy, log, or store the query.</p>
+
+<h3>4.3 External AI providers (off by default)</h3>
+<p>If you go to <em>Settings → External AI</em> and enter an API key for
+  OpenAI, Anthropic (Claude) or Google (Gemini), and then enable that provider
+  as active, chat messages you send are transmitted directly from your device
+  to that provider's servers, using your key. The provider's own privacy
+  policy applies. We have no servers in the middle and no access to your
+  messages or your key.</p>
+<p>Your API keys are stored encrypted on your device using Android's hardware
+  keystore (<code>EncryptedSharedPreferences</code>) and never leave your
+  device except attached to outgoing requests to the provider you configured
+  them for.</p>
+
+<h3>4.4 Local endpoint (off by default)</h3>
+<p>If you go to <em>Settings → Local endpoint</em> and configure a URL
+  pointing at an LLM server you control (for example, Ollama running on your
+  laptop at <code>http://192.168.1.10:11434</code>), the app sends chat
+  messages to that URL using the protocol you selected. We don't see the URL
+  or the traffic. The URL and any auth headers you add are stored encrypted
+  on device.</p>
+<p>If you enter a <code>http://</code> (cleartext) URL, the prompt travels
+  unencrypted on the local network you're on — please only enable that on
+  networks you trust.</p>
+
+<h3>4.5 That's it</h3>
+<p>There are no other network calls. There is no analytics SDK, no crash
+  reporting service, no advertising network, no attribution SDK. The list
+  above is exhaustive.</p>
+
+<h2>5. Children's privacy</h2>
+<p>The app is intended for users <strong>aged 13 and over</strong>. It is not
+  directed at children under 13 and does not knowingly collect any data from
+  anyone, so it does not knowingly collect data from children. If you believe
+  a child under 13 has installed and used the app, simply uninstalling it
+  removes all data.</p>
+
+<h2>6. Data retention and deletion</h2>
+<p>Because no personal data leaves your device, deletion is straightforward:</p>
+<ul>
+  <li><strong>In-app:</strong> <em>Settings → Forget everything</em> wipes all
+    chats, journal entries, memory facts, generated pages, your profile, and
+    resets all settings. Downloaded model files are kept (so you don't have
+    to download them again); you can remove them from <em>Settings → Models</em>.</li>
+  <li><strong>System:</strong> Uninstalling the app from Android removes every
+    byte the app has stored.</li>
+</ul>
+<p>We have nothing to delete on our side because we never received anything.</p>
+
+<h2>7. Your rights under GDPR / UK GDPR / CCPA</h2>
+<p>Because we do not collect or process your personal data, the access /
+  correction / portability / erasure rights granted by the GDPR, UK GDPR, the
+  California Consumer Privacy Act, and similar laws are satisfied
+  automatically:</p>
+<ul>
+  <li>We have no record of you to access, correct, port or delete.</li>
+  <li>We do not sell or "share" personal information as defined by the CCPA —
+    we do not collect any to begin with.</li>
+  <li>We do not use your data for profiling, automated decision-making,
+    cross-context behavioural advertising, or any analytics.</li>
+</ul>
+<p>If you believe we still hold data about you, please contact us at the email
+  above and we will investigate, though we expect the answer to be "we don't".</p>
+
+<h2>8. Third-party services</h2>
+<p>The app does not embed any third-party SDKs that collect personal data. It
+  uses these open-source libraries at runtime (none of which independently
+  phone home):</p>
+<ul>
+  <li>Google MediaPipe / LiteRT for on-device language-model inference.</li>
+  <li>ML Kit Text Recognition for on-device OCR of image attachments.</li>
+  <li>Room (Android Jetpack) for local storage.</li>
+  <li>OkHttp for the optional outbound HTTPS calls listed in section 4.</li>
+  <li>Jsoup for parsing the HTML returned by DuckDuckGo (only when you enable
+    web search).</li>
+</ul>
+<p>When you enable an optional cloud feature (sections 4.2, 4.3, 4.4), that
+  third party's terms and privacy policy apply to the data you send them.</p>
+
+<h2>9. Security</h2>
+<ul>
+  <li>Settings and chat content live in Android's per-app private storage,
+    inaccessible to other apps on a non-rooted device.</li>
+  <li>API keys and local-endpoint URLs are encrypted at rest using AES-256-GCM
+    via Android Jetpack's <code>EncryptedSharedPreferences</code>, which is
+    backed by the device's hardware keystore.</li>
+  <li>All outbound HTTPS traffic enforces TLS. Cleartext HTTP is only
+    permitted if you explicitly type an <code>http://</code> URL into the
+    Local Endpoint screen — at which point the screen warns you.</li>
+</ul>
+<p>No security system is perfect. Please keep your device's OS up to date and
+  use a screen lock.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If the app's behaviour changes in a way that affects this policy (for
+  example, if a future version adds telemetry or an account system), we
+  will:</p>
+<ul>
+  <li>Update this page with a new effective date and a "What changed" note at
+    the top.</li>
+  <li>Bump the in-app notice on first launch of the updated version so you
+    can review before continuing.</li>
+</ul>
+<p>You can compare versions by checking the "Effective date" at the top of
+  this page.</p>
+
+<h2>11. Contact</h2>
+<p>For any privacy question, write to <strong>[REPLACE WITH EMAIL]</strong>.</p>
+<p>For Play Store reporting, you can also use Play's "Flag as inappropriate"
+  link on the app's store listing.</p>
+
+<footer>
+  This policy was last updated on the effective date shown at the top of this
+  page.
+</footer>
+
+</body>
+</html>
